@@ -1,0 +1,422 @@
+# Mercay Island
+
+- Mercay Sword Chest
+- Mercay Clear Rocks
+- Mercay Oshus Dig
+- Mercay Cuccoo Chest
+- Mercay North Bonk Tree
+- Mercay Geozard Cave Chest
+- Mercay Geozard Cave South Chest West
+- Mercay Geozard Cave South Chest East
+- TotOK Phantom Hourglass
+- Mercay Freedle Tunnel Chest
+- Mercay Freedle Island Chest
+- Mercay Freedle Gift Item
+- Mercay Ojibe (Docks Guy) Item
+- Mercay Shipyard Chest
+- Mercay Oshus Spirit Gem
+- Mercay Oshus Phantom Sword
+- Mountain Passage Chest 1
+- Mountain Passage Chest 2
+- Mountain Passage Key Drop
+- Mountain Passage Rat Key
+
+# Shops
+
+- Island Shop Power Gem
+- Island Shop Quiver
+- Island Shop Bombchu Bag
+- Island Shop Heart Container
+- Beedle Shop Bomb Bag
+- Beedle Shop Wisdom Gem
+- Masked Beedle Heart Container
+- Masked Beedle Courage Gem
+- Beedle Membership Bronze
+- Beedle Membership Silver
+- Beedle Membership Gold
+- Beedle Membership Platinum
+- Beedle Membership VIP
+
+# Temple of the Ocean King
+
+- TotOK 1F SW Sea Chart Chest
+- TotOK 1F Linebeck Key
+- TotOK 1F Empty Chest
+- TotOK B1 Small Key
+- TotOK B1 Shoot Eye Chest
+- TotOK B1 Phantom Chest
+- TotOK B2 Bombchu Chest
+- TotOK B2 Phantom Chest
+- TotOK B2 Small Key
+- TotOK B3 Bow Chest
+- TotOK B3 Phantom Chest
+- TotOK B3 NW Chest
+- TotOK B3 SW Chest
+- TotOK B3 SE Chest
+- TotOK B3 Small Key
+- TotOK B3 NW Sea Chart Chest
+- TotOK B4 Phantom Eye Chest
+- TotOK B4 Phantom Chest
+- TotOK B4 Small Key
+- TotOK B5 Alt Path Chest
+- TotOK B5 Chest
+- TotOK B6 Phantom Chest
+- TotOK B6 Bow Chest
+- TotOK B6 Courage Crest
+- TotOK B7 North Chest
+- TotOK B7 Peg Chest
+- TotOK B7 Phantom Chest
+- TotOK B8 2 Crystals Chest
+- TotOK B8 Phantom Chest
+- TotOK B9 NW Chest
+- TotOK B9 Wizzrobe Chest
+- TotOK B9 Phantom Chest
+- TotOK B9.5 SE Sea Chart Chest
+- TotOK B10 Hammer Switch Chest
+- TotOK B10 Phantom Chest
+- TotOK B10 Phantom Eye Chest
+- TotOK B10 Small Key
+- TotOK B11 Phantom Eye Chest
+- TotOK B11 Phantom Chest
+- TotOK B12 NW Chest
+- TotOK B12 NE Chest
+- TotOK B12 Hammer Chest
+- TotOK B12 Kill Everything Chest
+- TotOK B12 Phantom Chest
+- TotOK B13 NE Sea Chart Chest
+
+# Ocean
+
+## Ocean SW
+
+- Ocean SW Salvage Courage Crest
+- Ocean SW Golden Frog X
+- Ocean SW Golden Frog Phi
+- Ocean SW Nyave Treasure
+
+# Ocean NW
+
+- Ocean NW Golden Frog N
+- Ocean NW Prince of Red Lion Combat Reward
+- Ocean NW Prince of Red Lions Trade Quest Item
+
+# Cannon Island
+
+- Cannon Island Bee Chest
+- Cannon Island Bee Dig
+- Cannon Island Cave Chest
+- Cannon Island Cliff Chest
+- Cannon Island SE Dig
+- Cannon Island Bonk Tree
+- Cannon Island East Dig
+- Cannon Island Cannon
+- Cannon Island Salvage Arm
+
+# Isle of Ember
+
+- Isle of Ember Astrid's Basement Dig
+- Isle of Ember Grapple Chest
+- Isle of Ember Summit Dig
+- Isle of Ember Summit Chest
+- Isle of Ember Astrid after Fire Temple
+
+# Temple of Fire
+
+- Temple of Fire 1F Keese Chest
+- Temple of Fire 1F Maze Chest
+- Temple of Fire 2F Boomerang Chest
+- Temple of Fire 2F Fire Keese Chest
+- Temple of Fire 2F Rat Key
+- Temple of Fire 3F Key Drop
+- Temple of Fire 3F Boss Key Chest
+- Temple of Fire Blaaz Heart Container
+- Temple of Fire Blaaz Dungeon Reward
+
+# Molida Island
+
+- Molida Island 2nd House Chest
+- Molida Island Romanos Tree Dig
+- Molida Cave Wayfarer Hideaway Chest
+- Molida Cave Grapple Chest
+- Molida Cave Geozard Dig
+- Molida Cave Shovel Chest
+- Molida Cave Shovel Room Dig
+- Molida Island Cliff Chest
+- Molida Island Cuccoo Grapple Tree Dig
+- Molida Island Cuccoo Grapple Small Island Dig
+- Molida Island North Dig Chest
+- Molida Island North Grapple Chest
+- Molida Archery 1700
+- Molida Archery 2000
+
+# Temple of Courage
+
+- Temple of Courage 1F Bomb Alcove Chest
+- Temple of Courage 1F Raised Platform Chest
+- Temple of Courage 1F Map Room Chest East
+- Temple of Courage 1F Map Room Chest West
+- Temple of Courage 1F Pols Voice Key
+- Temple of Courage 2F Beamos Maze Chest
+- Temple of Courage B1 Maze Chest
+- Temple of Courage B1 Bow Chest
+- Temple of Courage 2F Moving Platform Chest
+- Temple of Courage 2F Spike Corridor Chest
+- Temple of Courage B1 Torch Room Secret Chest
+- Temple of Courage 1F Pols Voice Key 2
+- Temple of Courage 2F Boss Key Chest
+- Temple of Courage 3F Before Boss Chest
+- Temple of Courage Crayk Dungeon Reward
+- Temple of Courage Crayk Sand of Hours
+- Temple of Courage Heart Container
+
+# Spirit Island
+
+- Spirit Island Outside Chest
+- Spirit Island Gauntlet Chest
+- Spirit Island Power Upgrade Level 1
+- Spirit Island Power Upgrade Level 2
+- Spirit Island Wisdom Upgrade Level 1
+- Spirit Island Wisdom Upgrade Level 2
+- Spirit Island Courage Upgrade Level 1
+- Spirit Island Courage Upgrade Level 2
+
+# Isle of Gusts
+
+- Isle of Gust Hideout Chest
+- Isle of Gust Miblin Cave North Chest
+- Isle of Gust Miblin Cave South Chest
+- Isle of Gust East Cliff Dig
+- Isle of Gust West Cliff Chest
+- Isle of Gust NW Dig
+- Isle of Gust Sandworm Chest
+
+# Temple of Wind
+
+- Temple of Wind B1 SE Corner Chest
+- Temple of Wind B1 Ledge Chest
+- Temple of Wind B2 Chest
+- Temple of Wind B2 Bombable Wall Item
+- Temple of Wind B1 Key Drop
+- Temple of Wind B2 Bomb Bag Chest
+- Temple of Wind 1F Boss Key Chest
+- Temple of Wind Cyclok Sand of Hours
+- Temple of Wind Cyclok Dungeon Reward
+- Temple of Wind Cyclok Heart Container
+
+# Bannan Island
+
+- Bannan Island Entrance Grapple Chest
+- Bannan Island Wayfarers Dig
+- Bannan Island Wayfarer Gift
+- Bannan Island Wayfarer Give Loovar
+- Bannan Island Wayfarer Give Rusty Swordfish
+- Bannan Island Wayfarer Give Legendary Neptoona
+- Bannan Island Wayfarer Give Stowfish
+- Bannan Island Give Letter to Joanne
+- Bannan Island East Grapple Chest East
+- Bannan Island East Grapple Chest West
+- Bannan Island East Grapple Dig
+- Bannan Island Cannon Game
+- Bannan Island Wayfarer Trade Quest Chest
+
+# Uncharted Island
+
+- Uncharted Island Eye Dig
+- Uncharted Island Grapple Chest
+- Uncharted Island Cyclone Slate
+
+# Zauz's Island
+
+- Zauz's Island Cuccoo Chest
+- Zauz's Island Secret Dig
+- Zauz's Island Triforce Crest
+- Zauz's Island Phantom Blade
+
+# Ghost Ship
+
+- Ghost Ship B1 Entrance Chest
+- Ghost Ship B1 Second Sister Chest
+- Ghost Ship B2 Third Sister Right Chest
+- Ghost Ship B2 Third Sister Left Chest
+- Ghost Ship B2 Spike Chest
+- Ghost Ship B3 Chest
+- Ghost Ship Cubus Sisters Ghost Key
+- Ghost Ship Cubus Sisters Heart Container
+- Ghost Ship Rescue Tetra
+
+# Ocean SE
+
+- Ocean SE Golden Frog Omega
+- Ocean SE Golden Frog W
+- Ocean Pirate Ambush Item
+
+# Ocean NE
+
+- Ocean NE Golden Frog Square
+- Ocean NE Man Of Smiles Item 1
+- Ocean NE Man Of Smiles Item 2
+- Ocean NE Man of Smiles Prize Postcard
+
+# Goron Island
+
+- Goron Island Yellow Chu Item
+- Goron Island Grapple Chest
+- Goron Island Goron Quiz
+- Goron Island North Bombchu Switch Chest
+- Goron Island North Dead End Chest
+- Goron Island North Spike Chest
+- Goron Island Chief Post Dungeon Item
+
+# Goron Temple
+
+- Goron Temple 1F Switch Chest
+- Goron Temple 1F Bow Chest
+- Goron Temple B1 Bombchu Bag Chest
+- Goron Temple B1 Kill Eyeslugs Chest
+- Goron Temple B3 Kill Miblins Chest
+- Goron Temple B2 Kill Eyeslugs Chest
+- Goron Temple B2 Boss Key Chest
+- Goron Temple Dongorongo Sand of Hours
+- Goron Temple Dongorongo Heart Container
+- Goron Temple Dongorongo Dungeon Reward
+
+# Harrow Island
+
+- Harrow Island Dig 1
+- Harrow Island Dig 2
+- Harrow Island Dig 3
+- Harrow Island Dig 4
+
+# Dee Ess Island
+
+- Dee Ess Menu Button Dig
+- Dee Ess Blow in Microphone Chest
+- Dee Ess Left Speakers Dig SSW
+- Dee Ess Right Speakers Dig SE
+- Dee Ess Left Speakers Dig West 
+- Dee Ess Win Goron Game
+- Dee Ess Eye Brute Chest
+
+# Isle of Frost
+
+- Isle of Frost Nobodo Grapple Chest
+- Isle of Frost Chief House Dig
+- Isle of Frost Estate Sign Dig
+- Isle of Frost Fofo Dig (SE)
+- Isle of Frost Dobo Dig (SW)
+- Isle of Frost Estate SW Island Dig
+- Isle of Frost Estate SE Island Dig
+- Isle of Frost Ice Field South Ledge West Chest
+- Isle of Frost Ice Field South Ledge East Chest
+- Isle of Frost Ice Field SE Ledge Chest
+- Isle of Frost Ice Field East Ledge Chest
+
+# Temple of Ice
+
+- Temple of Ice 3F Corner Chest
+- Temple of Ice 3F Switch State Chest
+- Temple of Ice 3F Key Drop
+- Temple of Ice 2F Grappling Hook Chest
+- Temple of Ice B1 Entrance Chest
+- Temple of Ice B1 SE Chest
+- Temple of Ice B1 Locked Room Chest
+- Temple of Ice B2 Bow Bounce Chest
+- Temple of Ice B2 Fight Chest
+- Temple of Ice B2 Boss Key Chest
+- Temple of Ice Gleeok Sand of Hours
+- Temple of Ice Gleeok Heart Container
+- Temple of Ice Dungeon Reward
+
+# Isle of the Dead
+
+- Isle of the Dead Rupoor Cave 1
+- Isle of the Dead Rupoor Cave 4
+- Isle of the Dead Rupoor Cave 2
+- Isle of the Dead Rupoor Cave 3
+- Isle of the Dead Face Cave Chest
+- Isle of the Dead Face Chest
+- Isle of the Dead Regal Necklace Chest
+
+# Isle of Ruins
+
+- Isle of Ruins Like-Like Dig
+- Isle of Ruins Bonk Tree
+- Isle of Ruins Doylan's Item
+- Isle of Ruins Lower Water Cave Chest
+- Isle of Ruins Maze Chest
+- Isle of Ruins Dodge Boulders Chest
+- Isle of Ruins Push Boulder Chest
+- Isle of Ruins Outside Doylan's Temple Chest
+- Isle of Ruins Outside Mutoh's Temple Chest
+
+# Mutoh's Temple
+
+- Mutoh's Temple 2F Like-Like Maze Chest
+- Mutoh's Temple 3F Hammer Chest
+- Mutoh's Temple B2 Spike Roller Chest
+- Mutoh's Temple B2 Ledge Chest
+- Mutoh's Temple B1 Lower Water Chest
+- Mutoh's Temple B1 Push Boulder Chest
+- Mutoh's Temple B1 Boss Key Chest
+- Mutoh's Temple Eox Sand of Hours
+- Mutoh's Temple Heart Container Chest
+- Mutoh's Temple Dungeon Reward
+
+# Maze Island
+
+- Maze Island Maze Chest
+- Maze Island SE Dig
+- Maze Island NE Dig
+- Maze Island NW Dig
+- Maze Island Beginner
+- Maze Island Normal
+- Maze Island Expert
+- Maze Island Bonus Reward
+
+# Goal Locations
+
+- GOAL: Beat Bellumbeck
+- GOAL: Triforce Door
+
+# Fishing
+
+- Fishing Catch Skippyjack
+- Fishing Catch Toona
+- Fishing Catch Loovar
+- Fishing Catch Rusty Swordfish
+- Fishing Catch Legendary Neptoona
+- Fishing Catch Stowfish
+
+# Salvage
+
+- Ocean SW Salvage #1 Molida SW
+- Ocean SW Salvage #2 Mercay NE
+- Ocean NW Salvage #3 Gusts SW
+- Ocean NW Salvage #4 Bannan SE
+- Ocean SW Salvage #5 Molida N
+- Ocean NW Salvage #6 Bannan W
+- Ocean NW Salvage #7 Gusts E
+- Ocean SW Salvage #8 Mercay SE
+- Ocean SW Salvage #9 Cannon W
+- Ocean NW Salvage #10 Gusts SE
+- Ocean NW Salvage #11 Gusts N
+- Ocean SE Salvage #12 Dee Ess N
+- Ocean SE Salvage #13 Harrow E
+- Ocean SE Salvage #14 Goron NW
+- Ocean SE Salvage #15 Goron W
+- Ocean SE Salvage #16 Goron NE
+- Ocean SE Salvage #17 Frost S
+- Ocean SW Salvage #18 Cannon S
+- Ocean NW Salvage #19 Gusts NE
+- Ocean NW Salvage #20 Bannan E
+- Ocean SW Salvage #21 Molida NW
+- Ocean SE Salvage #22 Harrow S
+- Ocean SE Salvage #23 Frost NW
+- Ocean NE Salvage #24 Ruins W
+- Ocean NE Salvage #25 Dead E
+- Ocean NE Salvage #26 Ruins SW
+- Ocean NE Salvage #27 Maze E
+- Ocean NE Salvage #28 Ruins NW
+- Ocean NE Salvage #29 Maze W
+- Ocean NE Salvage #30 Ruins S
+- Ocean NE Salvage #31 Dead S
