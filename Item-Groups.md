@@ -1,0 +1,31 @@
+- Small Keys
+- Vanilla Metals
+- Metals
+- Custom Metals
+- Treasure Items
+- Ammo Refills
+- Treasure Maps
+- Equipable Items
+- Spirits
+- Ship Items
+- Fish
+- Fishing Items
+- Sea Charts
+- Upgrades
+- Rupees
+- Throwable Keys
+- Boss Keys
+- Force Gems
+- Spirit Gems
+- Spirit Gem Packs
+- Shape Crystals
+- Collection Screen Keys
+- Keys
+- Trade Quest Items
+- Crests
+- Golden Frog Glyphs
+- Ships
+- Technical Items
+- Player Items
+- Rupoors
+- Swords
