@@ -117,6 +117,7 @@
 - Ocean NE Man of Smiles Prize Postcard
 
 # Cannon Island
+<img width="992" height="412" alt="cannon" src="https://github.com/user-attachments/assets/510f6b80-cd51-437d-b686-295b039543db" />
 
 - Cannon Island Bee Chest
 - Cannon Island Bee Dig
