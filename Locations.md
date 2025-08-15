@@ -411,6 +411,7 @@ Only buying up to Silver Tier is in logic, unless specified in the yaml.
 
 # Maze Island
 [Maze island guide on Zelda Dungeon](https://www.zeldadungeon.net/wiki/Maze_Island)
+
 <img width="590" height="430" alt="maze" src="https://github.com/user-attachments/assets/fd771b45-db0d-468a-a3fd-b7caa253ee7a" />
 
 - Maze Island Maze Chest
