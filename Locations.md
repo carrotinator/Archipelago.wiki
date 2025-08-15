@@ -93,12 +93,27 @@
 - Ocean SW Golden Frog X
 - Ocean SW Golden Frog Phi
 - Ocean SW Nyave Treasure
+- Ocean SW Nyave Trade Quest Item
 
-# Ocean NW
+## Ocean NW
 
 - Ocean NW Golden Frog N
 - Ocean NW Prince of Red Lion Combat Reward
 - Ocean NW Prince of Red Lions Trade Quest Item
+
+## Ocean SE
+
+- Ocean SE Golden Frog Omega
+- Ocean SE Golden Frog W
+- Ocean Pirate Ambush Item
+- Ocean SE Hoiger Howgendoogen Trade Quest Item
+
+## Ocean NE
+
+- Ocean NE Golden Frog Square
+- Ocean NE Man Of Smiles Item 1
+- Ocean NE Man Of Smiles Item 2
+- Ocean NE Man of Smiles Prize Postcard
 
 # Cannon Island
 
@@ -243,19 +258,6 @@
 - Ghost Ship Cubus Sisters Ghost Key
 - Ghost Ship Cubus Sisters Heart Container
 - Ghost Ship Rescue Tetra
-
-# Ocean SE
-
-- Ocean SE Golden Frog Omega
-- Ocean SE Golden Frog W
-- Ocean Pirate Ambush Item
-
-# Ocean NE
-
-- Ocean NE Golden Frog Square
-- Ocean NE Man Of Smiles Item 1
-- Ocean NE Man Of Smiles Item 2
-- Ocean NE Man of Smiles Prize Postcard
 
 # Goron Island
 
