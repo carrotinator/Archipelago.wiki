@@ -41,6 +41,16 @@ Using the save and quit to enter early is in Glitched Logic only
 
 # Shops
 
+Rupee logic expects you to be able to buy everything available for buying anything to be in logic. Minigames and killing phantoms in TotOK are considered sources of infinite treasure, so infinite rupees if you have access to the treasure teller. What complicates things is that the Mercay shop is liniar, and certain items require other items to be bought. 
+
+So if say the island shop locked the sw sea chart, the power gem would be in logic for only 500 rupees. If not, and the bomb bag is not locked behind island shop stuff, you need 500 (Beedle gem) + 1000 (beedle bomb bag) + 50 (cannon) + 500 (island gem) = 2050 to buy the island shop power gem. For the non-linear shops there's a flat multiplier of 0.7, that assumes that buying everything won't be required, inspired by how the shops in the oracles games work. 
+
+The discount from Beedle levels affects the logic for Beedle items. 
+
+Masked Beedle only counts if enabled in the Yaml.
+
+Logic doesn't consider certain low cost locations, like Eddo's checks on Cannon Island or Ojibe.
+
 ## Island Shops
 Island shops only give new items once you've bought the previous ones, and have the required base item for the capacity upgrades.
 
@@ -77,6 +87,26 @@ Only buying up to Silver Tier is in logic, unless specified in the yaml.
 - Beedle Membership VIP
 
 # Temple of the Ocean King
+
+## Small Keys
+Small keys in TotOK are re-gifted every time you enter TotOK. The first locked door on 1F is permanent though, and permanently uses a key.
+
+The yellow midway warp will save the small keys you had when you reached it, and any TotOK keys found after your first visit to the midway will also be re-gifted upon using the yellow warp.
+
+## Time Logic
+The nature of time logic is set in the Yaml
+- easy: each check has a time requirement based on walking to each location. Does not take yellow pots into account. Expects you to get everything with ~5 minutes
+- beginner: double the time requirement of easy. Expects you to get everything with ~10 minutes
+- medium: half of the easy times. Expects you to get everything with ~2.5 minutes
+- hard: a quarter of the easy times. Expects you to get everything with ~1.25 minutes
+- ph_only_b1: only the phantom hourglass item is required for checks past b1, checks above that are always in logic
+- ph_only_b4: only the phantom hourglass item is required for checks past b4, checks above that are always in logic 
+- no_logic: Sand of Hours does not effect logic
+
+You can also set the amount of time given by the `Phantom Hourglass`, `Sand of Hours` and how much time `Heart Container`s count for. Another options decides whether the game gives you `Sand of Hours` before acquiring the `Phantom Hourglass`. The heart option considers 2 out of your 3 starting hearts for time.
+For the regular time logic options, the game will try to generate two more `Sand of Hours` than you will logically need, with a minimum of 5. It will also cap them if the total time goes above 99:59.
+
+## Locations
 
 - TotOK 1F SW Sea Chart Chest
 - TotOK 1F Linebeck Key
@@ -149,10 +179,13 @@ Only buying up to Silver Tier is in logic, unless specified in the yaml.
 
 ## Ocean NE
 
+The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may not show up in UT unless you have the requirements for those.
+
 - Ocean NE Golden Frog Square
 - Ocean NE Man Of Smiles Item 1
 - Ocean NE Man Of Smiles Item 2
 - Ocean NE Man of Smiles Prize Postcard
+  - You need to reenter the ship and do the fight again to get the postcard check.
 
 # Cannon Island
 <img width="992" height="412" alt="cannon" src="https://github.com/user-attachments/assets/510f6b80-cd51-437d-b686-295b039543db" />
