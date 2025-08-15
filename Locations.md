@@ -330,14 +330,19 @@ Only buying up to Silver Tier is in logic, unless specified in the yaml.
 - Harrow Island Dig 4
 
 # Dee Ess Island
+<img width="508" height="422" alt="dee ess" src="https://github.com/user-attachments/assets/3c721ed9-e4a4-4d9b-bf5a-9e88f6b826d0" />
 
 - Dee Ess Menu Button Dig
 - Dee Ess Blow in Microphone Chest
+  - Blow while standing to the bottom left of the screen to spawn the chest
 - Dee Ess Left Speakers Dig SSW
-- Dee Ess Right Speakers Dig SE
 - Dee Ess Left Speakers Dig West 
+- Dee Ess Right Speakers Dig SE
 - Dee Ess Win Goron Game
+  - Goron Game opens after Beating Goron Temple
 - Dee Ess Eye Brute Chest
+  - In normal logic, eye brutes require Hammer, Chus or Bow + Sword to kill
+  - In hard logic+, eye brutes can be killed with their own bombs thus requiring nothing
 
 # Isle of Frost
 
@@ -372,9 +377,9 @@ Only buying up to Silver Tier is in logic, unless specified in the yaml.
 # Isle of the Dead
 
 - Isle of the Dead Rupoor Cave 1
-- Isle of the Dead Rupoor Cave 4
 - Isle of the Dead Rupoor Cave 2
 - Isle of the Dead Rupoor Cave 3
+- Isle of the Dead Rupoor Cave 4
 - Isle of the Dead Face Cave Chest
 - Isle of the Dead Face Chest
 - Isle of the Dead Regal Necklace Chest
@@ -405,6 +410,8 @@ Only buying up to Silver Tier is in logic, unless specified in the yaml.
 - Mutoh's Temple Dungeon Reward
 
 # Maze Island
+[Maze island guide on Zelda Dungeon](https://www.zeldadungeon.net/wiki/Maze_Island)
+<img width="590" height="430" alt="maze" src="https://github.com/user-attachments/assets/fd771b45-db0d-468a-a3fd-b7caa253ee7a" />
 
 - Maze Island Maze Chest
 - Maze Island SE Dig
@@ -423,11 +430,13 @@ Only buying up to Silver Tier is in logic, unless specified in the yaml.
 # Fishing
 
 - Fishing Catch Skippyjack
+  - Get pretty rare after getting the big catch lure. The rando will disable the big catch lure until you catch one.
 - Fishing Catch Toona
 - Fishing Catch Loovar
 - Fishing Catch Rusty Swordfish
 - Fishing Catch Legendary Neptoona
 - Fishing Catch Stowfish
+  - Stowfish are a rare additional fish found on Rusty Swordfish. Odds are probably 1/10 per rusty caught.
 
 # Salvage
 
