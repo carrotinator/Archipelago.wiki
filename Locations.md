@@ -1,5 +1,5 @@
 # Mercay Island
-<img width="578" height="486" alt="mercay" src="https://github.com/user-attachments/assets/759e0c5d-43ce-4d34-b7b0-892f982486b9" />
+<img width="578" height="486" alt="mercay" src="https://github.com/user-attachments/assets/1cce554e-68ea-44b0-ae0e-88d98087fac2" />
 
 - Mercay Sword Chest
 - Mercay Clear Rocks
