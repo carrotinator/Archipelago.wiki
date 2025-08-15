@@ -1,5 +1,6 @@
 # Mercay Island
 <img width="578" height="486" alt="mercay" src="https://github.com/user-attachments/assets/1cce554e-68ea-44b0-ae0e-88d98087fac2" />
+
 ## Useful Info
 - The milk bar will heal you and refill your ammo for free
 - Opening the Collection Screen and flipping the screen will prime a Warp to Start. Enter any Entrance to warp to Tuzi's House on Mercay Island. There will be messages in the client confirming the warp.
