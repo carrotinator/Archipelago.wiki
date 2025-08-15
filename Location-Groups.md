@@ -1,0 +1,55 @@
+- Shops
+- Island Shops
+- Beedle
+- Masked Beedle
+- Minigames
+- Rupee Dig Spots
+- Trade Quest
+- Bonk Trees
+- Wayaway's Ship
+- Golden Frogs
+- Salvage
+- Spirit Upgrades
+- Fishing Locations
+- Fish
+- Salvage Locations
+- Mercay Island
+- Mountain Passage
+- Beedle's Ship
+- Temple of the Ocean King
+- Ocean
+- Open Ocean
+- Ocean SW
+- Ocean NW
+- Ocean SE
+- Ocean NE
+- Ocean Unspecific
+- Traveller Ships
+- Ships
+- Nyave's Ship
+- Cannon Island
+- Isle of Ember
+- Temple of Fire
+- Molida Island
+- Temple of Courage
+- Spirit Island
+- PoRL's Ship
+- Isle of Gust
+- Temple of Wind
+- Bannan Island
+- Uncharted Island
+- Zauz's Island
+- Ghost Ship
+- Linebeck's Ship
+- Goron Island
+- Goron Temple
+- Harrow Island
+- Dee Ess Island
+- Isle of Frost
+- Temple of Ice
+- Isle of the Dead
+- Isle of Ruins
+- Mutoh's Temple
+- Maze Island
+- Credits
+- Man of Smiles' Ship
