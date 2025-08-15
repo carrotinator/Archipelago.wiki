@@ -13,10 +13,21 @@
 - Mercay Freedle Tunnel Chest
 - Mercay Freedle Island Chest
 - Mercay Freedle Gift Item
+  - Freedle with gift an item when you have the SE Sea Chart
 - Mercay Ojibe (Docks Guy) Item
+  - Ojibe sells you an item for 50 rupees if you have the Courage Crest
 - Mercay Shipyard Chest
+  - The shipyard opens after beating Temple of Fire.
+  - Entering the Shipyard prevents future Ship items from auto-equipping, instead you can freely customize your ship with parts of all Ship items you've found.
 - Mercay Oshus Spirit Gem
+  - Triggers either off beating Temple of Wind, or having the Phantom Blade + Hourglass
 - Mercay Oshus Phantom Sword
+  - Available when you have the Phantom Blade and the Phantom Hourglass
+
+## Mountain Passage
+You can enter from the west with either Sword or Explosives. Saving and Quitting will always place you back at the west entrance, and can softlock you if done from the east entrance, forcing a warp to start.
+Using the save and quit to enter early is in Glitched Logic only
+
 - Mountain Passage Chest 1
 - Mountain Passage Chest 2
 - Mountain Passage Key Drop
@@ -24,14 +35,35 @@
 
 # Shops
 
+## Island Shops
+Island shops only give new items once you've bought the previous ones, and have the required base item for the capacity upgrades.
+
 - Island Shop Power Gem
+  - Costs 500 Rupees
 - Island Shop Quiver
+  - Costs 1000 Rupees
+  - Requires Bow and having bought Island Shop Power Gem
 - Island Shop Bombchu Bag
+  - Costs 1000 Rupees
+  - Requires Bow, Bombchus and having bought Island Shop Power Gem and Island Shop Quiver
 - Island Shop Heart Container
+  - Costs 2000 Rupees, and all of the above
+
+## Beedle
 - Beedle Shop Bomb Bag
 - Beedle Shop Wisdom Gem
+
+## Masked Beedle
+Masked Beedle appears between 22:00 and 0:00 on weekdays, and between 10:00 and 12:00 on weekends.
+
 - Masked Beedle Heart Container
 - Masked Beedle Courage Gem
+
+## Beedle Membership
+Membership thresholds are at 1, 20, 50, 100 and 200 points.
+In the starting pool you will get two 50 Point items, three 20 Point items and four 10 Point items if enabled in yaml.
+Only buying up to Silver Tier is in logic, unless specified in the yaml.
+
 - Beedle Membership Bronze
 - Beedle Membership Silver
 - Beedle Membership Gold
