@@ -8,27 +8,40 @@
 
 ## Locations
 - Mercay Sword Chest
+  - In the cave next to Oshus' house, write 7 on the blank sign to access the chest.
 - Mercay Clear Rocks
+  - Talk to the man in front of the westernmost house on the island and remove all rocks in his coop.
 - Mercay Oshus Dig
+  - Dig south of the tree next to the sword cave.
 - Mercay Cuccoo Chest
+  - Grab a cuccoo and jump across the gap west of the island shop.
 - Mercay North Bonk Tree
+  - Bonk on the northernmost tree next to Freedle Island
 - Mercay Geozard Cave Chest
+  - Use a bomb on the cracked wall on the path to TotOK. The chest is at the end of the cave.
 - Mercay Geozard Cave South Chest West
+  - Use your bow to activate the eye at the end of Geozard cave. After crossing the bridge it opens and exiting the cave, stay on the high ground and follow towards the village.
 - Mercay Geozard Cave South Chest East
+  - Same as above.
 - TotOK Phantom Hourglass
+  - Go to the Phantom Hourglass pedestal in the lobby of TotOK. Approach it to trigger the cutscene. 
 - Mercay Freedle Tunnel Chest
+  - Use a bomb on the wall west of the Bonk Tree. There is a secret switch south of the middle part of the bridge, hit it to spawn the chest.
 - Mercay Freedle Island Chest
+  - East of Freedle.
 - Mercay Freedle Gift Item
-  - Freedle with gift an item when you have the SE Sea Chart
+  - Talk to Freedle once you have the SE Sea Chart.
 - Mercay Ojibe (Docks Guy) Item
-  - Ojibe sells you an item for 50 rupees if you have the Courage Crest
+  - Ojibe sells you an item for 50 rupees if you have the Courage Crest.
 - Mercay Shipyard Chest
   - The shipyard opens after beating Temple of Fire.
   - Entering the Shipyard prevents future Ship items from auto-equipping, instead you can freely customize your ship with parts of all Ship items you've found.
 - Mercay Oshus Spirit Gem
-  - Triggers either off beating Temple of Wind, or having the Phantom Blade + Hourglass
+  - Triggers either off beating Temple of Wind, or having the Phantom Blade + Hourglass.
+  - Talk to Oshus in his house.
 - Mercay Oshus Phantom Sword
-  - Available when you have the Phantom Blade and the Phantom Hourglass
+  - Available when you have the Phantom Blade and the Phantom Hourglass.
+  - Talk to Oshus in his house
 
 ## Mountain Passage
 You can enter from the west with either Sword or Explosives. Saving and Quitting will always place you back at the west entrance, and can softlock you if done from the east entrance, forcing a warp to start.
