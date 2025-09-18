@@ -204,6 +204,8 @@ The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may
 <img width="992" height="412" alt="cannon" src="https://github.com/user-attachments/assets/510f6b80-cd51-437d-b686-295b039543db" />
 
 - Cannon Island Bee Chest
+<img width="872" height="646" alt="image" src="https://github.com/user-attachments/assets/0047f8b9-cb00-4f3a-a42a-615a26d5f7c9" />
+Navigates to the west side of the island, there is a path that leads inland that has a treasure chest on it.
 - Cannon Island Bee Dig
 - Cannon Island Cave Chest
 - Cannon Island Cliff Chest
@@ -218,6 +220,8 @@ The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may
 - Isle of Ember Astrid's Basement Dig
 - Isle of Ember Grapple Chest
 - Isle of Ember Summit Dig
+<img width="852" height="646" alt="image" src="https://github.com/user-attachments/assets/8a254f50-b81f-4fda-9526-8200aa6dd5b4" />
+Dig up the small flower patch
 - Isle of Ember Summit Chest
 - Isle of Ember Astrid after Fire Temple
 
@@ -238,6 +242,8 @@ The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may
 - Molida Island 2nd House Chest
 - Molida Island Romanos Tree Dig
 - Molida Cave Wayfarer Hideaway Chest
+<img width="854" height="645" alt="image" src="https://github.com/user-attachments/assets/02b08a7e-e146-4615-8bdc-13f4c301c94b" />
+Use the shovel to dig up the hole and drop down. Open the treasure chest inside.
 - Molida Cave Grapple Chest
 - Molida Cave Geozard Dig
 - Molida Cave Shovel Chest
@@ -285,19 +291,34 @@ The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may
 
 - Isle of Gust Hideout Chest
 - Isle of Gust Miblin Cave North Chest
+<img width="842" height="319" alt="image" src="https://github.com/user-attachments/assets/7093fbe9-2ed4-415e-a949-b875631c8eb1" />
+Defeat all enemies in the area to make the chest spawn
 - Isle of Gust Miblin Cave South Chest
+<img width="825" height="300" alt="image" src="https://github.com/user-attachments/assets/fe756dca-8048-40a8-8a69-70748a97d3f0" />
+The Chest is just sitting in the middle of the room
 - Isle of Gust East Cliff Dig
+<img width="765" height="284" alt="image" src="https://github.com/user-attachments/assets/20f57a52-4541-4385-b05e-f10c75ed31ca" />
 - Isle of Gust West Cliff Chest
+<img width="837" height="309" alt="image" src="https://github.com/user-attachments/assets/5cfd0d82-b637-4caf-a3b3-b52c51f90d04" />
 - Isle of Gust NW Dig
+<img width="768" height="288" alt="image" src="https://github.com/user-attachments/assets/17184b6c-03e7-4786-b20e-7aedf0e4293c" />
 - Isle of Gust Sandworm Chest
+<img width="862" height="324" alt="image" src="https://github.com/user-attachments/assets/a2e5f1e2-a05a-4949-b104-400f1c9702e6" />
 
 # Temple of Wind
 
 - Temple of Wind B1 SE Corner Chest
+<img width="859" height="309" alt="image" src="https://github.com/user-attachments/assets/808a79e7-854b-4cb8-ac8d-b174e4a1265c" />
 - Temple of Wind B1 Ledge Chest
+<img width="856" height="317" alt="image" src="https://github.com/user-attachments/assets/a35df584-75e8-4cd8-b000-5d69708cb6e8" />
 - Temple of Wind B2 Chest
+<img width="838" height="310" alt="image" src="https://github.com/user-attachments/assets/5c1dd47a-4bc9-4bd2-ae24-b3eebd50792e" />
 - Temple of Wind B2 Bombable Wall Item
+<img width="792" height="300" alt="image" src="https://github.com/user-attachments/assets/5f7b0413-ad89-40bf-8a17-482430eb2de4" />
+Bomb the wall and get the chest inside.
 - Temple of Wind B1 Key Drop
+<img width="843" height="321" alt="image" src="https://github.com/user-attachments/assets/53816427-2340-4677-a6c4-c462a069a5f4" />
+Appears after activating both windmills.
 - Temple of Wind B2 Bomb Bag Chest
 - Temple of Wind 1F Boss Key Chest
 - Temple of Wind Cyclok Sand of Hours
@@ -323,13 +344,19 @@ The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may
 # Uncharted Island
 
 - Uncharted Island Eye Dig
+<img width="792" height="302" alt="image" src="https://github.com/user-attachments/assets/08ce3982-59a5-4b03-89fb-134b53875d2c" />
 - Uncharted Island Grapple Chest
 - Uncharted Island Cyclone Slate
+<img width="573" height="429" alt="image" src="https://github.com/user-attachments/assets/47a6095b-5f71-4e85-897f-63f78ddd97f0" />
+<img width="738" height="392" alt="image" src="https://github.com/user-attachments/assets/480eeefd-44ff-4203-b5ad-aa1c6442a643" />
+Hit the statues in the order shown on the first image
 
 # Zauz's Island
 
 - Zauz's Island Cuccoo Chest
+<img width="853" height="316" alt="image" src="https://github.com/user-attachments/assets/c3818e70-6670-47fe-9fa3-7cad46d167c8" />
 - Zauz's Island Secret Dig
+<img width="860" height="323" alt="image" src="https://github.com/user-attachments/assets/11456c39-f5c5-41b1-9203-9d10fa34807e" />
 - Zauz's Island Triforce Crest
 - Zauz's Island Phantom Blade
 
@@ -348,6 +375,8 @@ The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may
 # Goron Island
 
 - Goron Island Yellow Chu Item
+<img width="463" height="346" alt="image" src="https://github.com/user-attachments/assets/7facffa8-4992-41f7-bfbe-f5d68a8dd709" />
+Help the young goron by killing the electric chus
 - Goron Island Grapple Chest
 - Goron Island Goron Quiz
 - Goron Island North Bombchu Switch Chest
