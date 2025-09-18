@@ -206,7 +206,7 @@ The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may
 - Cannon Island Bee Chest
 <img width="872" height="646" alt="image" src="https://github.com/user-attachments/assets/0047f8b9-cb00-4f3a-a42a-615a26d5f7c9" />
 
-Navigates to the west side of the island, there is a path that leads inland that has a treasure chest on it.
+Navigate to the west side of the island, there is a path that leads inland that has a treasure chest on it.
 - Cannon Island Bee Dig
 - Cannon Island Cave Chest
 - Cannon Island Cliff Chest
