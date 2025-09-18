@@ -475,10 +475,20 @@ Press the switch on the other side of the wall to lower the spikes
 
 - Isle of Frost Nobodo Grapple Chest
 - Isle of Frost Chief House Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/5aa58bf6-f8b5-420a-b30c-98dc13f35039" />
+
 - Isle of Frost Estate Sign Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/bd4b9bab-db32-4341-b70c-547bdd126e56" />
+
 - Isle of Frost Fofo Dig (SE)
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/f5d52b56-efba-4ef8-9478-c3898600c2b6" />
+
 - Isle of Frost Dobo Dig (SW)
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/4797104f-62c4-40ea-893d-43cd40dec1bb" />
+
 - Isle of Frost Estate SW Island Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/3ff1309b-fa9a-4bd8-93db-54cc5218be55" />
+
 - Isle of Frost Estate SE Island Dig
 - Isle of Frost Ice Field South Ledge West Chest
 - Isle of Frost Ice Field South Ledge East Chest
