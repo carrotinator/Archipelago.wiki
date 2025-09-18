@@ -519,8 +519,6 @@ Press the switch on the other side of the wall to lower the spikes
 - Isle of the Dead Rupoor Cave 4
 - Isle of the Dead Face Cave Chest
 - Isle of the Dead Face Chest
-<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/a9e91b2c-b320-40ad-817f-edaeec243198" />
-
 - Isle of the Dead Regal Necklace Chest
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/2328ba86-0335-4db7-81fe-6a861497725e" />
 
