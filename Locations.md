@@ -396,23 +396,24 @@ Hit the statues in the order shown on the first image
 - Goron Island Yellow Chu Item
 <img width="463" height="346" alt="image" src="https://github.com/user-attachments/assets/7facffa8-4992-41f7-bfbe-f5d68a8dd709" />
 
-Help the young goron by killing the electric chus
+Help the young Goron by killing the electric chus
 - Goron Island Grapple Chest
 - Goron Island Goron Quiz
-<img width="1010" height="759" alt="image" src="https://github.com/user-attachments/assets/a806ab32-4843-4e3a-92f8-525b12adb791" />
-You don't need to talk to all the gorons like in vanilla, only shoot the yellow chus and use the microphone to open the bridge. Then answer the questions of the big goron in this house.
-  - How Many Gorons Live on this island: 14
-  - How many homes are there on this island: 6
-  - The Goron at this spot! What is he staring at: Ship
-  - What question is this: 4
-  - What color were the odd creatures on the cliff: Yellow
-  - How many Goron children are on the island: 6
-  - How many Rupees have you won so far: 46
-  - How many Gorons are in their homes right now: 7
-  - How many Gorons are outside right now: 7
-  - What is on this spot? Chest
-  - How many rocks are there in this home: 3
-  - Of the Gorons outside, how many are adults: 4
+  <img width="1010" height="759" alt="image" src="https://github.com/user-attachments/assets/a806ab32-4843-4e3a-92f8-525b12adb791" />
+
+  You don't need to talk to all the gorons like in vanilla, only shoot the yellow chus and use the microphone to open the bridge. Then answer the questions of the big goron in this house.
+   - How Many Gorons Live on this island: 14
+   - How many homes are there on this island: 6
+   - The Goron at this spot! What is he staring at: Ship
+   - What question is this: 4
+   - What color were the odd creatures on the cliff: Yellow
+   - How many Goron children are on the island: 6
+   - How many Rupees have you won so far: 46
+   - How many Gorons are in their homes right now: 7
+   - How many Gorons are outside right now: 7
+   - What is on this spot? Chest
+   - How many rocks are there in this home: 3
+   - Of the Gorons outside, how many are adults: 4
 
 - Goron Island North Bombchu Switch Chest
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/b045e284-f7dc-4bf3-b09d-ab52f14efce0" />
