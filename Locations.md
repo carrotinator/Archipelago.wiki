@@ -448,14 +448,26 @@ Press the switch on the other side of the wall to lower the spikes
 <img width="508" height="422" alt="dee ess" src="https://github.com/user-attachments/assets/3c721ed9-e4a4-4d9b-bf5a-9e88f6b826d0" />
 
 - Dee Ess Menu Button Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/73888efd-5b00-4359-9c13-8f2e905877a7" />
+
 - Dee Ess Blow in Microphone Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/bfb29164-439d-40f1-bc03-dd9d18d04dd4" />
+
   - Blow while standing to the bottom left of the screen to spawn the chest
 - Dee Ess Left Speakers Dig SSW
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/82abfebf-88b3-436f-85af-bb96a53d3e40" />
+
 - Dee Ess Left Speakers Dig West 
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/10fec35f-3850-448b-9183-cbaad97284a4" />
+
 - Dee Ess Right Speakers Dig SE
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/4eccd528-73e2-4b10-b097-838d1ff231f6" />
+
 - Dee Ess Win Goron Game
   - Goron Game opens after Beating Goron Temple
 - Dee Ess Eye Brute Chest
+<img width="1010" height="757" alt="image" src="https://github.com/user-attachments/assets/4dccc277-3545-4e2f-b02c-7b03ff9786b8" />
+
   - In normal logic, eye brutes require Hammer, Chus or Bow + Sword to kill
   - In hard logic+, eye brutes can be killed with their own bombs thus requiring nothing
 
