@@ -412,7 +412,7 @@ How many Gorons are in their homes right now
 How many rocks are there in this home: 3
 
 - Goron Island North Bombchu Switch Chest
-<img width="2032" height="766" alt="image" src="https://github.com/user-attachments/assets/b045e284-f7dc-4bf3-b09d-ab52f14efce0" />
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/b045e284-f7dc-4bf3-b09d-ab52f14efce0" />
 
 Blow up this switch with a bombchu then run to the chest, drop the bombchu as far from the switch as you can.
 - Goron Island North Dead End Chest
