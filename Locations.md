@@ -361,6 +361,8 @@ Appears after activating both windmills.
 <img width="792" height="302" alt="image" src="https://github.com/user-attachments/assets/08ce3982-59a5-4b03-89fb-134b53875d2c" />
 
 - Uncharted Island Grapple Chest
+In the first room of the same cave you get the Slate in, at the North East corner.
+
 - Uncharted Island Cyclone Slate
 <img width="573" height="429" alt="image" src="https://github.com/user-attachments/assets/47a6095b-5f71-4e85-897f-63f78ddd97f0" />
 
@@ -530,7 +532,7 @@ Bomb the wall in the first cave, solve the maze and find the four chests
 - Isle of the Dead Face Chest
 <img width="268" height="203" alt="image" src="https://github.com/user-attachments/assets/2396e0de-7f43-425c-8c08-5cf3e22824bb" />
 
-After exiting the cave from the previous check you will apear on the area that looks like a face
+After exiting the cave from the previous check you will appear on the area that looks like a face.
 - Isle of the Dead Regal Necklace Chest
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/2328ba86-0335-4db7-81fe-6a861497725e" />
 
