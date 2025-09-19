@@ -521,8 +521,16 @@ Press the switch on the other side of the wall to lower the spikes
 - Isle of the Dead Rupoor Cave 2
 - Isle of the Dead Rupoor Cave 3
 - Isle of the Dead Rupoor Cave 4
+<img width="818" height="203" alt="image" src="https://github.com/user-attachments/assets/58a74ae3-b5c7-4544-a181-9b291208d237" />
+
+Bomb the wall in the first cave, solve the maze and find the four chests
 - Isle of the Dead Face Cave Chest
+<img width="814" height="199" alt="image" src="https://github.com/user-attachments/assets/f7493526-f512-4e64-9b47-aa31a5bb3e33" />
+
 - Isle of the Dead Face Chest
+<img width="268" height="203" alt="image" src="https://github.com/user-attachments/assets/2396e0de-7f43-425c-8c08-5cf3e22824bb" />
+
+After exiting the cave from the previous check you will apear on the area that looks like a face
 - Isle of the Dead Regal Necklace Chest
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/2328ba86-0335-4db7-81fe-6a861497725e" />
 
