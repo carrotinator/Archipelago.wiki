@@ -506,6 +506,9 @@ Press the switch on the other side of the wall to lower the spikes
 # Isle of Frost
 
 - Isle of Frost Nobodo Grapple Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/97f17ee3-4123-45d8-939e-d952d3687350" />
+
+Grapple from below
 - Isle of Frost Chief House Dig
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/5aa58bf6-f8b5-420a-b30c-98dc13f35039" />
 
@@ -522,17 +525,36 @@ Press the switch on the other side of the wall to lower the spikes
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/3ff1309b-fa9a-4bd8-93db-54cc5218be55" />
 
 - Isle of Frost Estate SE Island Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/5dde5b96-ca64-44a6-8754-7bf0bdcfe50b" />
+
 - Isle of Frost Ice Field South Ledge West Chest
 - Isle of Frost Ice Field South Ledge East Chest
-- Isle of Frost Ice Field SE Ledge Chest
-- Isle of Frost Ice Field East Ledge Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/f7a91406-389f-4fa1-a43b-443848b77db2" />
 
+Climb up the south ledge of the island, hopping on top of a grapple pole
+- Isle of Frost Ice Field SE Ledge Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/e8997445-0414-40a7-b5ef-31ccaf1e74f6" />
+
+Continue along the south ledge
+- Isle of Frost Ice Field East Ledge Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/f2d1825b-8c9e-4694-81bf-c8e0b8ad91e3" />
+
+Continue along the south ledge
 # Temple of Ice
 
 - Temple of Ice 3F Corner Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/543b4e03-0a20-4898-82aa-a565545a59b6" />
+
 - Temple of Ice 3F Switch State Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/0180a84a-fcd6-4ce4-a161-6b9a13f59b91" />
+
 - Temple of Ice 3F Key Drop
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/d19d52eb-6cf7-4cc6-9376-fdfa0c9d6203" />
+
+Hit the 4 orbs from this location
 - Temple of Ice 2F Grappling Hook Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/82f8f17f-ed37-4b96-ab0a-8110188381c8" />
+
 - Temple of Ice B1 Entrance Chest
 - Temple of Ice B1 SE Chest
 - Temple of Ice B1 Locked Room Chest
