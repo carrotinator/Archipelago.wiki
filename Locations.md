@@ -315,6 +315,8 @@ The Chest is just sitting in the middle of the room
 
 
 # Temple of Wind
+Follow this guide for temple navigation
+https://www.zeldadungeon.net/phantom-hourglass-walkthrough/temple-of-wind/#c4_3
 
 - Temple of Wind B1 SE Corner Chest
 <img width="859" height="309" alt="image" src="https://github.com/user-attachments/assets/808a79e7-854b-4cb8-ac8d-b174e4a1265c" />
@@ -334,6 +336,9 @@ Bomb the wall and get the chest inside.
 
 Appears after activating both windmills.
 - Temple of Wind B2 Bomb Bag Chest
+<img width="545" height="210" alt="image" src="https://github.com/user-attachments/assets/9cb9809c-8ffb-45ce-bf4f-b8d54e655809" />
+
+North West corner of B2, requires a key
 - Temple of Wind 1F Boss Key Chest
 - Temple of Wind Cyclok Sand of Hours
 - Temple of Wind Cyclok Dungeon Reward
