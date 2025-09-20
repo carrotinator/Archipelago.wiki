@@ -557,9 +557,16 @@ Hit the 4 orbs from this location
 
 - Temple of Ice B1 Entrance Chest
 - Temple of Ice B1 SE Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/21b00e3f-2b9b-444b-a3ae-2ba906e45814" />
+
 - Temple of Ice B1 Locked Room Chest
 - Temple of Ice B2 Bow Bounce Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/6849aae0-7e08-4e11-8c05-f322ce57bf85" />
+
+Hit the eyes by bouncing arrows off the grapple rope.
 - Temple of Ice B2 Fight Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/de2db129-1157-4b9c-99f0-d327c2301b97" />
+
 - Temple of Ice B2 Boss Key Chest
 - Temple of Ice Gleeok Sand of Hours
 - Temple of Ice Gleeok Heart Container
