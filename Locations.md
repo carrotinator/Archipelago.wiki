@@ -299,6 +299,8 @@ Use the shovel to dig up the hole and drop down. Open the treasure chest inside.
 # Spirit Island
 
 - Spirit Island Outside Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/9f8671ab-3ced-43c2-b485-8b361aeb8c70" />
+
 - Spirit Island Gauntlet Chest
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/c7de361f-3bd7-4ce1-8751-7a7cab9f184c" />
 
