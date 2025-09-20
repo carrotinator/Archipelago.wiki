@@ -231,14 +231,28 @@ Dig up the small flower patch
 - Isle of Ember Astrid after Fire Temple
 
 # Temple of Fire
-
+Follow this guide for temple navigation.
+https://www.zeldadungeon.net/phantom-hourglass-walkthrough/temple-of-fire/#c2_2
 - Temple of Fire 1F Keese Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/1f43ef82-9b90-48af-9898-f772340f8f0c" />
+
 - Temple of Fire 1F Maze Chest
 - Temple of Fire 2F Boomerang Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/09947297-243e-4725-b984-973463de11ac" />
+
 - Temple of Fire 2F Fire Keese Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/b900448d-a237-449a-a19e-2a912615084f" />
+
+Kill all the fire keese in the bottom area of the floor
 - Temple of Fire 2F Rat Key
+Kill the rat carrying the key, you can see the key on the map.
 - Temple of Fire 3F Key Drop
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/bd320892-e7fe-4b2c-915e-3a834310c219" />
+
+Hit the orbs in the order written on the map above
 - Temple of Fire 3F Boss Key Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/27436173-bbb5-4d27-8453-7af7e09ad6bb" />
+
 - Temple of Fire Blaaz Heart Container
 - Temple of Fire Blaaz Dungeon Reward
 
@@ -286,6 +300,8 @@ Use the shovel to dig up the hole and drop down. Open the treasure chest inside.
 
 - Spirit Island Outside Chest
 - Spirit Island Gauntlet Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/c7de361f-3bd7-4ce1-8751-7a7cab9f184c" />
+
 - Spirit Island Power Upgrade Level 1
 - Spirit Island Power Upgrade Level 2
 - Spirit Island Wisdom Upgrade Level 1
