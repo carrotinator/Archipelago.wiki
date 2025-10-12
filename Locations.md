@@ -219,6 +219,8 @@ Navigate to the west side of the island, there is a path that leads inland that 
 # Isle of Ember
 
 - Isle of Ember Astrid's Basement Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/d28e6a8f-1392-4a2f-9d2c-ee335c143c86" />
+
 - Isle of Ember Grapple Chest
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/d16408eb-0495-491b-9a3f-14f67f6a7218" />
 
