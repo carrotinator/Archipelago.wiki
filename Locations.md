@@ -239,6 +239,8 @@ https://www.zeldadungeon.net/phantom-hourglass-walkthrough/temple-of-fire/#c2_2
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/1f43ef82-9b90-48af-9898-f772340f8f0c" />
 
 - Temple of Fire 1F Maze Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/f926b6de-b337-4e90-8157-b867d80521f8" />
+
 - Temple of Fire 2F Boomerang Chest
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/09947297-243e-4725-b984-973463de11ac" />
 
