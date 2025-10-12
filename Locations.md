@@ -263,19 +263,34 @@ Hit the orbs in the order written on the map above
 # Molida Island
 
 - Molida Island 2nd House Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/b69423bd-6efb-4e9c-ad9f-a07762d4ca05" />
+
 - Molida Island Romanos Tree Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/cc9e02af-34e2-4459-b05c-2ad7503787a4" />
+
 - Molida Cave Wayfarer Hideaway Chest
 <img width="854" height="645" alt="image" src="https://github.com/user-attachments/assets/02b08a7e-e146-4615-8bdc-13f4c301c94b" />
 
 Use the shovel to dig up the hole and drop down. Open the treasure chest inside.
 - Molida Cave Grapple Chest
 - Molida Cave Geozard Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/6334907d-d31e-412a-8f56-39903380c347" />
+
 - Molida Cave Shovel Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/dea2c8bc-d372-4329-abfd-86a495dc5dc9" />
+
+Behind the bombable wall in the same room as the mini-boss, but you have to go though another room to get to the other side of the river
 - Molida Cave Shovel Room Dig
+Same room as the previous
 - Molida Island Cliff Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/70bf342a-42d7-4fce-ac7c-596e3efcadde" />
+
 - Molida Island Cuccoo Grapple Tree Dig
 - Molida Island Cuccoo Grapple Small Island Dig
 - Molida Island North Dig Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/3b554ce7-87d0-4eb2-a6cb-21c41322ed33" />
+
+Down this hole will be the chest.
 - Molida Island North Grapple Chest
 - Molida Archery 1700
 - Molida Archery 2000
