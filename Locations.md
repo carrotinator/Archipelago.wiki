@@ -298,16 +298,41 @@ Down this hole will be the chest.
 # Temple of Courage
 
 - Temple of Courage 1F Bomb Alcove Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/d28bc6c6-8576-4696-8ac2-da9d53a22349" />
+
 - Temple of Courage 1F Raised Platform Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/b38774f1-b875-43d6-9963-a4be51f8976c" />
+
 - Temple of Courage 1F Map Room Chest East
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/f447198d-30bf-4aec-82ad-546512a34cb8" />
+
 - Temple of Courage 1F Map Room Chest West
+Same room as above.
 - Temple of Courage 1F Pols Voice Key
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/0c60a3b2-f9be-4a72-8b8c-1675ac8a8fce" />
+
+Kill the monster here for the key
 - Temple of Courage 2F Beamos Maze Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/503969d5-3e4d-4876-a3c5-0cd1a54054cb" />
+
+Pull the switches in the order Up, Down Right Left
 - Temple of Courage B1 Maze Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/fc35b025-4c38-471d-9a77-a3cee539e2ed" />
+
 - Temple of Courage B1 Bow Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/fb187358-2175-4e3c-95aa-7d85dbeb4d3d" />
+
 - Temple of Courage 2F Moving Platform Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/33f499cc-cd7b-4731-b933-dcb8e8988a4b" />
+
+Hit the two eyes to spawn the chest
 - Temple of Courage 2F Spike Corridor Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/db3d9d0f-1610-4bc0-911f-e64d8f4eea19" />
+
 - Temple of Courage B1 Torch Room Secret Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/3242665a-3592-46ac-9407-1a7ac1d8febe" />
+
+Hit the arrow redirector to if faces up, then shoot it to spawn the chest
 - Temple of Courage 1F Pols Voice Key 2
 - Temple of Courage 2F Boss Key Chest
 - Temple of Courage 3F Before Boss Chest
