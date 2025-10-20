@@ -696,6 +696,8 @@ Enter the pyramid and go, North, East, East, North, North. Then exit the pyramid
 
 # Salvage
 
+The treasure maps are numbered the same way as the [zelda dungeon treasure map guide](https://www.zeldadungeon.net/wiki/Phantom_Hourglass_Treasure_Maps)
+
 - Ocean SW Salvage #1 Molida SW
 - Ocean SW Salvage #2 Mercay NE
 - Ocean NW Salvage #3 Gusts SW
