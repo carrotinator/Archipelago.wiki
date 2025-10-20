@@ -471,7 +471,7 @@ Hit the statues in the order shown on the first image
 Help the young Goron by killing the electric chus
 - Goron Island Grapple Chest
 - Goron Island Goron Quiz
-  <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/a806ab32-4843-4e3a-92f8-525b12adb791" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/a806ab32-4843-4e3a-92f8-525b12adb791" />
 
   You don't need to talk to all the gorons like in vanilla, only shoot the yellow chus and use the microphone to open the bridge. Then answer the questions of the big goron in this house.
    - How Many Gorons Live on this island: 14
