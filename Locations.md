@@ -639,6 +639,8 @@ Enter the pyramid and go, North, East, East, North, North. Then exit the pyramid
 
 # Isle of Ruins
 
+<img width="672" height="484" alt="ruins 2" src="https://github.com/user-attachments/assets/5b82b4f2-6032-450e-8bc5-b255862b6ba8" />
+
 - Isle of Ruins Like-Like Dig
 - Isle of Ruins Bonk Tree
 - Isle of Ruins Doylan's Item
