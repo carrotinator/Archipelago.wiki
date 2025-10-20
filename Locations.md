@@ -204,7 +204,7 @@ The man of smiles ship spawns blue chuchus after beating Mutoh's Temple, and may
 <img width="992" height="412" alt="cannon" src="https://github.com/user-attachments/assets/510f6b80-cd51-437d-b686-295b039543db" />
 
 - Cannon Island Bee Chest
-<img width="872" height="646" alt="image" src="https://github.com/user-attachments/assets/0047f8b9-cb00-4f3a-a42a-615a26d5f7c9" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/0047f8b9-cb00-4f3a-a42a-615a26d5f7c9" />
 
 Navigate to the west side of the island, there is a path that leads inland that has a treasure chest on it.
 - Cannon Island Bee Dig
@@ -226,7 +226,7 @@ Navigate to the west side of the island, there is a path that leads inland that 
 
 Grapple the chest from the left
 - Isle of Ember Summit Dig
-<img width="852" height="646" alt="image" src="https://github.com/user-attachments/assets/8a254f50-b81f-4fda-9526-8200aa6dd5b4" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/8a254f50-b81f-4fda-9526-8200aa6dd5b4" />
 
 Dig up the small flower patch
 - Isle of Ember Summit Chest
@@ -269,7 +269,7 @@ Hit the orbs in the order written on the map above
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/cc9e02af-34e2-4459-b05c-2ad7503787a4" />
 
 - Molida Cave Wayfarer Hideaway Chest
-<img width="854" height="645" alt="image" src="https://github.com/user-attachments/assets/02b08a7e-e146-4615-8bdc-13f4c301c94b" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/02b08a7e-e146-4615-8bdc-13f4c301c94b" />
 
 Use the shovel to dig up the hole and drop down. Open the treasure chest inside.
 - Molida Cave Grapple Chest
@@ -471,7 +471,7 @@ Hit the statues in the order shown on the first image
 Help the young Goron by killing the electric chus
 - Goron Island Grapple Chest
 - Goron Island Goron Quiz
-  <img width="1010" height="759" alt="image" src="https://github.com/user-attachments/assets/a806ab32-4843-4e3a-92f8-525b12adb791" />
+  <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/a806ab32-4843-4e3a-92f8-525b12adb791" />
 
   You don't need to talk to all the gorons like in vanilla, only shoot the yellow chus and use the microphone to open the bridge. Then answer the questions of the big goron in this house.
    - How Many Gorons Live on this island: 14
@@ -542,7 +542,7 @@ Press the switch on the other side of the wall to lower the spikes
 - Dee Ess Win Goron Game
   - Goron Game opens after Beating Goron Temple
 - Dee Ess Eye Brute Chest
-<img width="1010" height="757" alt="image" src="https://github.com/user-attachments/assets/4dccc277-3545-4e2f-b02c-7b03ff9786b8" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/4dccc277-3545-4e2f-b02c-7b03ff9786b8" />
 
   - In normal logic, eye brutes require Hammer, Chus or Bow + Sword to kill
   - In hard logic+, eye brutes can be killed with their own bombs thus requiring nothing
