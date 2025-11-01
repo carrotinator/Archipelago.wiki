@@ -1,4 +1,4 @@
-Welcome to the Phantom Hourglass for Archipelago wiki!
+Welcome to the Phantom Hourglass Randomizer for Archipelago wiki!
 
 ## Useful links
 
