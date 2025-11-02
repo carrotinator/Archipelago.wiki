@@ -335,7 +335,12 @@ Hit the two eyes to spawn the chest
 Hit the arrow redirector to if faces up, then shoot it to spawn the chest
 - Temple of Courage 1F Pols Voice Key 2
 - Temple of Courage 2F Boss Key Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/3bf642c5-b4b3-43fd-a9f3-bb277e8856f9" />
+
+     Shoot the eyes on the four pilars in the same order as the room on the left
 - Temple of Courage 3F Before Boss Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/0ef6cc45-5669-4f72-8a30-b3361ec85299" />
+
 - Temple of Courage Crayk Dungeon Reward
 - Temple of Courage Crayk Sand of Hours
 - Temple of Courage Heart Container
