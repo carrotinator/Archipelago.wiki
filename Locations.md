@@ -418,7 +418,11 @@ North West corner of B2, requires a key
 
 - Bannan Island Entrance Grapple Chest
 - Bannan Island Wayfarers Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/09c3fa1b-e4f9-45ac-aa81-5278bfa3d8d7" />
+
 - Bannan Island Wayfarer Gift
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/03949153-d705-4352-a6ec-25e7111d5e3c" />
+
 - Bannan Island Wayfarer Give Loovar
 - Bannan Island Wayfarer Give Rusty Swordfish
 - Bannan Island Wayfarer Give Legendary Neptoona
