@@ -363,6 +363,8 @@ Hit the arrow redirector to if faces up, then shoot it to spawn the chest
 # Isle of Gusts
 
 - Isle of Gust Hideout Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/4b0c20e5-fc47-41ff-99f1-ce53360b0c0e" />
+
 - Isle of Gust Miblin Cave North Chest
 <img width="842" height="319" alt="image" src="https://github.com/user-attachments/assets/7093fbe9-2ed4-415e-a949-b875631c8eb1" />
 
