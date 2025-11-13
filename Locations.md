@@ -137,6 +137,8 @@ For the regular time logic options, the game will try to generate two more `Sand
 - TotOK B3 SE Chest
 - TotOK B3 Small Key
 - TotOK B3 NW Sea Chart Chest
+<img width="707" height="953" alt="image" src="https://github.com/user-attachments/assets/c0927b54-7ad5-4089-8d2f-0fd54001b2be" />
+You can skip a key with grappling hook
 - TotOK B4 Phantom Eye Chest
 - TotOK B4 Phantom Chest
 - TotOK B4 Small Key
