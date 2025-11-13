@@ -12,15 +12,15 @@ I think the file format is a type of XML, so you can probably use it in other so
 
 Finished Examples:
 
-<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/78b21897-b5fc-4cb3-80a7-a57de4464c69" />
-<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/0ec6dc19-3083-44cc-9c2b-ad52b9930e71" />
-<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/0aeb7584-e58c-41c6-9e9d-a884323fec2c" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/78b21897-b5fc-4cb3-80a7-a57de4464c69" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0ec6dc19-3083-44cc-9c2b-ad52b9930e71" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0aeb7584-e58c-41c6-9e9d-a884323fec2c" />
 
 ## Logic Graphs
 These are the messy graphs i used to figure out logic. They may be out of date if i found any issues while playtesting, but they're cool graphs that might be useful to people
 ### Mercay
 
-<img width="1600" height="650" alt="image" src="https://github.com/user-attachments/assets/953147d9-f7a1-4bf8-8daf-c628dec586f6" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/953147d9-f7a1-4bf8-8daf-c628dec586f6" />
 
 
 ### Ember
