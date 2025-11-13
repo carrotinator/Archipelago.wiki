@@ -8,7 +8,7 @@ Here is a [Flowchart Template](https://github.com/user-attachments/files/2328226
 It is a drawio file, for the flowcharting software [draw.io](https://www.drawio.com/). 
 I think the file format is a type of XML, so you can probably use it in other software too if you like!
 
-<img width="1120" height="908" alt="image" src="https://github.com/user-attachments/assets/827347ec-6e34-4d3d-b9ea-d77e1ee1ec6b" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/827347ec-6e34-4d3d-b9ea-d77e1ee1ec6b" />
 
 Finished Examples:
 
