@@ -1,6 +1,7 @@
 [Dragonrrod's Competitive Ruleset for Archipelago](https://docs.google.com/document/d/1LZG3a-30ruljCvNvZsnYfN9M1ID9W0gdfAtjVxBlcls/edit?usp=sharing)
 
 # Baseline Rules
+- Don't share information with other players, or gain information from other players like watching their streams.
 - No savestates, emulator speedup or other emulator abuse.
 - You may use whatever control scheme you're comfortable with, including controller patches.
 - You may use a boat speed cheat with a hotkey to toggle the cheat menu. Address is `021FA0A4` in `ARM7 system bus`, with default max speed being `0x200`.
@@ -38,8 +39,13 @@ list of rando-relevant [tricks and glitches](https://github.com/carrotinator/Arc
 - Boss shuffle, because dying/savewarping in a boss room will respawn you at their vanilla dungeon, not their randomized one.
 - Overworld transition plando, jumping into loading zones usually sends you to their vanilla connection.
 
+# If Streaming
+- Show both DS screens, your bizhawk client and the corner of the screen that shows bizhawk stuff happening, like toggling the cheat menu
+- We'll probably use [racetime.gg](https://racetime.gg/archipelago)
+
 # Checklist
 - Have you read the rules/settings for the race?
 - Have you set up boat cheats correctly?
 - Are you using save slot 1? (some check backups only work in slot 1 for now)
 - Do you know how to warp to start? (open the collection screen, swap the screens, exit and enter any loading zone)
+- Have you set hotkeys for microphone and cheat toggle?
