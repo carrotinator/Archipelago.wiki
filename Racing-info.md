@@ -2,8 +2,8 @@
 
 # Baseline Rules
 - Don't share game information with other players while playing, or gain information from other players like watching their streams.
-- No savestates, emulator speedup or other emulator abuse.
 - You may use whatever control scheme you're comfortable with, including controller patches.
+- No savestates, emulator speedup or other emulator abuse, with one exception:
 - You may use a boat speed cheat with a hotkey to toggle the cheat menu. Address is `021FA0A4` in `ARM7 system bus`, with default max speed being `0x200`.
 - You may not strategically disconnect from the client/server. If it happens by accident, don't move until it connects again. Client crashes disconnect the client and require restarting it.
 - Abusing bugs in the randomizer is frowned upon. If you find something that can spoil races, let @Carrotinator know so it can be patched
