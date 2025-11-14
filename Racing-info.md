@@ -1,7 +1,7 @@
 [Dragonrrod's Competitive Ruleset for Archipelago](https://docs.google.com/document/d/1LZG3a-30ruljCvNvZsnYfN9M1ID9W0gdfAtjVxBlcls/edit?usp=sharing)
 
 # Baseline Rules
-- Don't share information with other players, or gain information from other players like watching their streams.
+- Don't share game information with other players while playing, or gain information from other players like watching their streams.
 - No savestates, emulator speedup or other emulator abuse.
 - You may use whatever control scheme you're comfortable with, including controller patches.
 - You may use a boat speed cheat with a hotkey to toggle the cheat menu. Address is `021FA0A4` in `ARM7 system bus`, with default max speed being `0x200`.
