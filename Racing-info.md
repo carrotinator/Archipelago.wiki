@@ -41,6 +41,7 @@ list of rando-relevant [tricks and glitches](https://github.com/carrotinator/Arc
 
 # If Streaming
 - Show both DS screens, your bizhawk client and the corner of the screen that shows bizhawk stuff happening, like toggling the cheat menu
+- Make sure game audio is being streamed
 - We'll probably use [racetime.gg](https://racetime.gg/archipelago)
 
 # Checklist
