@@ -29,7 +29,7 @@ list of rando-relevant [tricks and glitches](https://github.com/carrotinator/Arc
 
 # Racing Template
 [tloz_ph race template 1.yaml](https://github.com/user-attachments/files/23542472/tloz_ph.race.template.1.yaml)
-- 3 specific dungeons
+- 3 specific dungeons, others are excluded
 - Metals spawn bellumbeck
 - Duplicate hammer, grapple, shovel and boomerang
 - Starting hint for SW Sea Chart
