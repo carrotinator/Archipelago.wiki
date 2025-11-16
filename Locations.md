@@ -290,12 +290,18 @@ Same room as the previous
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/70bf342a-42d7-4fce-ac7c-596e3efcadde" />
 
 - Molida Island Cuccoo Grapple Tree Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/49f5ebd4-fe44-40fd-93f6-f15388fdeb12" />
+
 - Molida Island Cuccoo Grapple Small Island Dig
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/d0335e6e-a8f1-4d54-ba05-f448f34bf66c" />
+
 - Molida Island North Dig Chest
 <img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/3b554ce7-87d0-4eb2-a6cb-21c41322ed33" />
 
 Down this hole will be the chest.
 - Molida Island North Grapple Chest
+<img width="512" height="192" alt="image" src="https://github.com/user-attachments/assets/7dd330e0-19bc-4520-a9a9-b24732e49c9f" />
+
 - Molida Archery 1700
 - Molida Archery 2000
 
