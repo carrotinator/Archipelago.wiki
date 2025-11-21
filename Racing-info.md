@@ -50,3 +50,4 @@ list of rando-relevant [tricks and glitches](https://github.com/carrotinator/Arc
 - Are you using save slot 1? (some check backups only work in slot 1 for now)
 - Do you know how to warp to start? (open the collection screen, swap the screens, exit and enter any loading zone)
 - Have you set hotkeys for microphone and cheat toggle?
+- Have you set up your in game time to accommodate beedle? Masked beedle spawns from 10pm to midnight on weekdays, and 10am to midday on weekends.
