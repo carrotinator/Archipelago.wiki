@@ -27,8 +27,8 @@
 
 list of rando-relevant [tricks and glitches](https://github.com/carrotinator/Archipelago/blob/main/worlds/tloz_ph/docs/tricks_and_skips.md)
 
-# Racing Template
-[tloz_ph race template 1.yaml](https://github.com/user-attachments/files/23542472/tloz_ph.race.template.1.yaml)
+# Default Racing Template
+[race template for v0.7.6](https://github.com/user-attachments/files/24133474/tloz_ph.race.template.7.6.yaml)
 - 3 specific dungeons, others are excluded
 - Metals spawn bellumbeck
 - Duplicate hammer, grapple, shovel and boomerang
@@ -37,7 +37,7 @@ list of rando-relevant [tricks and glitches](https://github.com/carrotinator/Arc
 
 ## Discouraged settings for competitive
 - Boss shuffle, because dying/savewarping in a boss room will respawn you at their vanilla dungeon, not their randomized one.
-- Overworld transition plando, jumping into loading zones usually sends you to their vanilla connection.
+- TotOK shortcut warps, they disable time in TotOK when warping to blue warps.
 
 # If Streaming
 - Show both DS screens, your bizhawk client and the corner of the screen that shows bizhawk stuff happening, like toggling the cheat menu
