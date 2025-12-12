@@ -33,7 +33,7 @@ list of rando-relevant [tricks and glitches](https://github.com/carrotinator/Arc
 - Metals spawn bellumbeck
 - Duplicate hammer, grapple, shovel and boomerang
 - Starting hint for SW Sea Chart
-- Small keys/boss keys in own dungeon
+- Small keys/boss keys/pedestal items in own dungeon
 
 ## Discouraged settings for competitive
 - Boss shuffle, because dying/savewarping in a boss room will respawn you at their vanilla dungeon, not their randomized one.
