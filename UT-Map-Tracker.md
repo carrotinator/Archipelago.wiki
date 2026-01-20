@@ -1,4 +1,4 @@
-Phantom Hourglass now has a map tracker in UT! But some features require some custom setup.
+Phantom Hourglass now has a map tracker in UT, thanks to @palex00, @catzador and @carrotinator! But some features require some custom setup.
 
 ## Setup Instructions
 1. Get the latest version of tloz_ph.apworld and put it in archipelago/custom_worlds
@@ -8,7 +8,7 @@ Phantom Hourglass now has a map tracker in UT! But some features require some cu
 5. Done! Now you can launch UT as usual through the archipelago launcher.
 
 ### What does this do?
-This allows the apworld to hide icons on the map tracker that it doesn't want it to show. It will hide unrandomized entrances and interior locations who's entrances have been randomized, as well as events if you disable them in the yaml. Not doing the proper setup causes entrances and locations to stack on top of each other and be difficult to select in the map view.
+This allows the apworld to hide icons on the map tracker that it doesn't want it to show. It will hide unrandomized entrances and interior locations who's entrances have been randomized, as well as events if you disable them in the yaml. Not doing the proper setup causes entrances and locations to stack on top of each other and be difficult to select in the map view, and shows a bunch of busy useless entrances when not playing entrance randomizer.
 
 You can check the code changes in [this pull request](https://github.com/FarisTheAncient/Archipelago/pull/114)
 
@@ -26,6 +26,6 @@ Ever tried boarding a boat, but you don't have the correct sea chart? Later you 
 - mark_on_pass: blocked entrances are only marked on actually traversing them.
 - unmark_when_opened: entrances are marked when checked, but when you unlock the requirements for traversing them they are unmarked again!
 
-### `/get_logical_path` features
-`/get_logical_path` is a useful ut command for entrance randomizer. It will list what entrances you need to go to to reach a given location, entrance or region provided they are in logic. It will take advantage of small shortcuts you unlock during your game, and also map warp destinations after you've used them once. You can toggle shortcut behavior in your `host.yaml`.
+## `/get_logical_path` features
+`/get_logical_path` is a useful ut command for entrance randomizer. It will pick a shortest path and list what entrances you need to go through to reach a given location, entrance or region provided they are in logic. It takes advantage of small shortcuts you unlock during your game, and map warp destinations after you've used them once. You can toggle shortcut behavior in your `host.yaml`.
 Most islands and dungeons have several aliases for simpler traversal.
