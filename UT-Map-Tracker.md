@@ -25,3 +25,7 @@ Ever tried boarding a boat, but you don't have the correct sea chart? Later you 
 - mark_on_check: blocked entrances are permanently marked on trying to enter them.
 - mark_on_pass: blocked entrances are only marked on actually traversing them.
 - unmark_when_opened: entrances are marked when checked, but when you unlock the requirements for traversing them they are unmarked again!
+
+### `/get_logical_path` features
+`/get_logical_path` is a useful ut command for entrance randomizer. It will list what entrances you need to go to to reach a given location, entrance or region provided they are in logic. It will take advantage of small shortcuts you unlock during your game, and also map warp destinations after you've used them once. You can toggle shortcut behavior in your `host.yaml`.
+Most islands and dungeons have several aliases for simpler traversal.
